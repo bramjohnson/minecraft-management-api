@@ -1,9 +1,16 @@
 {
-  "main": "main.js",
+  "main": "dist/main.js",
+  "types": "dist/main.d.ts",
+  "files": [
+    "dist"
+  ],
   "name": "minecraft-management-api",
   "version": "1.0.0",
   "dependencies": {
     "@types/ws": "^8.18.1",
     "ws": "^8.19.0"
+  },
+  "scripts": {
+    "build": "tsc"
   }
 }
