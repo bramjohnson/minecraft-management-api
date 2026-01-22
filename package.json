@@ -1,0 +1,9 @@
+{
+  "main": "main.js",
+  "name": "minecraft-management-api",
+  "version": "1.0.0",
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "ws": "^8.19.0"
+  }
+}
